@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wash Buddy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- choose a cycle screen -->
+  <div class="choose-cycle">
+    <div>
+      <p id="asking">Heavy load today, huh? <br> Let's pick a cycle.</p>
+    </div>
+    <div id="washing-machine-blur">
+      <img src="./assets/done0.png" alt="washing machine">
+    </div>
+    <div class="buttons">
+      <button id="quick-wash">Quick Wash</button>
+      <button id="standard-cycle">Standard Cycle</button>
+      <button id="heavy-duty">Heavy Duty</button>
+    </div>
+  </div>
+
+  <!-- spin -->
+  <div class="running">
+    <div id="timer">
+      <p id="minutes">00</p>
+      <p>:</p>
+      <p id="seconds">00</p>
+    </div>
+    <div id="washing-machine">
+      <img id="washing-machine-img" src="./assets/spin_scale6.gif" alt="washing machine">
+    </div>
+    <div class="buttons">
+      <button id="pause">Forgot something?</button>
+    </div>
+  </div>
+
+  <!-- done -->
+  <div class="done">
+    <div id="timer">
+      <p id="minutes">00</p>
+      <p>:</p>
+      <p id="seconds">00</p>
+    </div>
+    <div id="washing-machine">
+      <img id="washing-machine-img" src="./assets/done.gif" alt="washing machine">
+    </div>
+    <div class="buttons">
+      <button id="restart">All clean. <br> Another load?</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
