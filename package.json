@@ -1,7 +1,7 @@
 {
-  "name": "washbuddy",
+  "name": "washybuddy",
   "version": "1.0.0",
-  "description": "Wash Buddy is pomodoro application which is inspired by washing machine. You can choose 25, 50, and 75 minutes study times (Quick Wash, Standard Cycle, Heavy Duty).",
+  "description": "Washy Buddy is pomodoro application which is inspired by washing machine. You can choose 25, 50, and 75 minutes study times (Quick Wash, Standard Cycle, Heavy Duty).",
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -9,8 +9,8 @@
     "build": "electron-builder"
   },
   "build": {
-    "appId": "com.washbuddy.app",
-    "productName": "Wash Buddy",
+    "appId": "com.washybuddy.app",
+    "productName": "Washy Buddy",
     "win": {
       "target": "nsis",
       "icon": "assets/a_sock.ico"

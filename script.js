@@ -13,7 +13,7 @@ const restartBtn = document.querySelector("#restart");
 
 const askingText = document.querySelector("#asking");
 
-const audio = new Audio('./assets/rochick-8-bit-logo-291104.mp3');
+const audio = new Audio('./assets/jigle3.mp3');
 
 const asking = [
   "Heavy load today, huh? <br> Let's pick a cycle.",

@@ -1,7 +1,7 @@
-# WashBuddy (Momo entertainment system 🐈)
-WashBuddy is a Pomodoro application inspired by a washing machine. You can choose between 25, 50, and 75-minute study sessions (Quick Wash, Standard Cycle, Heavy Duty).
+# Washy Buddy (Momo entertainment system 🐈)
+Washy Buddy is a Pomodoro application inspired by a washing machine. You can choose between 25, 50, and 75-minute study sessions (Quick Wash, Standard Cycle, Heavy Duty).
 
-The idea comes from the similarity between studying and doing laundry. Sometimes tasks pile up and feel overwhelming, just like laundry. However, once you finish, you feel refreshed and accomplished. WashBuddy is designed to recreate that feeling and help users stay motivated.
+The idea comes from the similarity between studying and doing laundry. Sometimes tasks pile up and feel overwhelming, just like laundry. However, once you finish, you feel refreshed and accomplished. Washy Buddy is designed to recreate that feeling and help users stay motivated.
 
 ## Preview
 ![App Screenshot](./assets/previews/preview.gif)
@@ -12,7 +12,7 @@ The idea comes from the similarity between studying and doing laundry. Sometimes
 ## How to Use
 you can easily use this app by downloading and installing:
 
- **Wash Buddy Setup 1.0.0.exe**
+ **Washy Buddy Setup 1.0.0.exe**
 
 ## How to Run (for developers)
 
@@ -42,7 +42,7 @@ npm run build
 - Simple and intuitive interface
 
 ## Author
-Eunyoung Bang, ebang@umass.edu
+- Eunyoung Bang, ebang@umass.edu
 
 ### Special Thanks
-I would like to thank Doa Kim and Heejin An for their continuous support and encouragement. I would also like to thank Raymond for helping name the application :>
+I would like to thank Doa Kim and Heejin An for their continuous support and encouragement. I would also like to thank Raymond for helping name the application, and jigle3.mp3 for being part of the application. :>
